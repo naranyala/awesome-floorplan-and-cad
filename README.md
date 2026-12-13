@@ -35,6 +35,7 @@ A curated list of awesome floor plan and CAD software, libraries, tools, file fo
 | [SolveSpace](https://solvespace.com/) | https://solvespace.com/ | GPLv3 | Parametric 2D/3D, constraint-based sketching, Boolean operations, exports STEP/DXF/SVG | Linux, macOS, Windows |
 | [OpenSCAD](https://openscad.org/) | https://openscad.org/ | GPL-2.0 | Script-only 3D CAD, CSG modeling, exports STL/DXF/SVG | Linux, macOS, Windows |
 | [BRL-CAD](https://brlcad.org/) | https://brlcad.org/ | LGPL | Ray-tracing-based solid modeling, CSG, military-grade precision | Linux, macOS, Windows |
+| [Structural CAD Analyzer](https://github.com/serhanapak/pafta_araci) | https://serhanapak.github.io/pafta_araci/ | MIT | Reviews columns, beams, wall candidates and grids in structural floor plans (DXF, DWG with reader) | Windows, Linux, macOS (Apple Silicon) |
 
 ### Commercial
 
